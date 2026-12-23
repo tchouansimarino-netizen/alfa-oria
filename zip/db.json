@@ -1,0 +1,96 @@
+{
+  "admins": [
+    {
+      "userId": 1,
+      "role": "primary_admin",
+      "permissions": ["read", "write", "delete", "moderate", "manage_users"]
+    },
+    {
+      "userId": 2,
+      "role": "primary_admin",
+      "permissions": ["read", "write", "delete", "moderate", "manage_users"]
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "franck_oria",
+      "name": "Franck Martial",
+      "role": "admin",
+      "isPrimaryAdmin": true,
+      "bio": "Co-administrateur principal d'ORIA — flux rétro-moderne à Douala."
+    },
+    {
+      "id": 2,
+      "username": "marino_oria",
+      "name": "Marino",
+      "role": "admin",
+      "isPrimaryAdmin": true,
+      "bio": "Co-administrateur principal d'ORIA — gouvernance et opérations."
+    },
+    {
+      "id": 3,
+      "username": "alice_mmi",
+      "name": "Alice",
+      "role": "member",
+      "isPrimaryAdmin": false,
+      "bio": "Communication & veille communautaire."
+    },
+    {
+      "id": 4,
+      "username": "lynsha_mmi",
+      "name": "Lynsha",
+      "role": "member",
+      "isPrimaryAdmin": false,
+      "bio": "Coordination éditoriale et retours utilisateurs."
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Lancement du prototype ORIA",
+      "content": "Premiers tests locaux avec JSON Server pour valider le fil d'actualité.",
+      "likes": 12,
+      "createdAt": "2026-12-22T14:00:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "title": "Note de gouvernance ORIA",
+      "content": "Validation conjointe des règles de publication et du suivi des comptes.",
+      "likes": 10,
+      "createdAt": "2026-12-22T15:00:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "title": "Identité rétro-moderne",
+      "content": "Le contraste entre cartes nettes et typographie éditoriale fonctionne bien.",
+      "likes": 8,
+      "createdAt": "2026-12-22T15:10:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 4,
+      "title": "Checklist de modération",
+      "content": "Validation manuelle des brouillons avant publication sur le réseau.",
+      "likes": 5,
+      "createdAt": "2026-12-22T15:45:00Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "userId": 2,
+      "body": "Validé côté admin, on peut tester les requêtes GET et POST."
+    },
+    {
+      "id": 2,
+      "postId": 1,
+      "userId": 4,
+      "body": "On pourra ajouter les signalements au prochain tour."
+    }
+  ]
+}
